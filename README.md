@@ -47,19 +47,9 @@ My logo is a K made of 13 dots. Five of them have day jobs. The one above just d
   </tr>
 </table>
 
-## Selected work
-
-<table>
-  <tr>
-    <td width="33%" valign="top"><a href="https://aifestafricaofficial.vercel.app/"><img src="assets/work-AIFestAfrica.webp" alt="AIFEST Africa homepage"></a><br><b>AIFEST Africa</b><br>The home of Uganda's inter-university AI hackathon</td>
-    <td width="33%" valign="top"><a href="https://onsite-care.vercel.app/"><img src="assets/work-OnsiteCare.webp" alt="Onsite Care homepage"></a><br><b>Onsite Care</b><br>Bringing medical care to patients wherever they are</td>
-    <td width="33%" valign="top"><a href="https://tiqvah.vercel.app/"><img src="assets/work-Tiqvah.webp" alt="Tiqvah Solutions homepage"></a><br><b>Tiqvah Solutions</b><br>A digital home for a community development organisation</td>
-  </tr>
-</table>
-
-See [every project](https://www.shakiran.dev/projects) and [all my AI work](https://www.shakiran.dev/ai).
-
 ## Let's build something
+
+See [my projects](https://www.shakiran.dev/projects) and [my AI work](https://www.shakiran.dev/ai).
 
 I'm taking on freelance AI and design projects, and I'm open to full-time roles. Say hello at [hello@shakiran.dev](mailto:hello@shakiran.dev).
 
